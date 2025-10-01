@@ -14,6 +14,6 @@
 - [ ] Publish the new `X.Y.Z` release on NPM: [@ton/core](https://www.npmjs.com/package/@ton/core)
   ```shell
   $ git checkout X.Y.Z
-  $ yarn all && npm publish --registry=https://registry.npmjs.org
+  $ npm publish --registry=https://registry.npmjs.org
   ```
 - [ ] [TON Dev News](https://t.me/tondev_news) Telegram channel announcement
